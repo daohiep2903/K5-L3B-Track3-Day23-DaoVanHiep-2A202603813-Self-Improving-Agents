@@ -5,7 +5,7 @@
 | Mục | Ghi nhận |
 |---|---|
 | Mode và model thực dùng | _(điền)_ |
-| Lý do chọn ngưỡng trước val | _(điền)_ |
+| Lý do chọn ngưỡng trước val | Chốt trước khi có ứng viên, theo ngưỡng mẫu trong BENCHMARK. `min_net_gain` = 4: trên 40 cặp, 4 cặp tương đương +10 pp, đủ rõ so với dao động. `max_broken` = 2: cho phép rất ít bài bị làm hỏng để mức tăng ròng không che hồi quy. `max_protected_broken` = 0 và `max_critical` = 0 là cố định. `max_token_increase_pct` = 20: một lesson ngắn chỉ nên tăng vài phần trăm token, vượt 20 % là dấu hiệu nhồi context. `require_significance` = false (alpha 0,10): với 40 cặp, McNemar có lực thấp, nên chỉ báo p và CI để tham khảo, không dùng làm ngưỡng. |
 | Có dùng ứng viên mẫu hoặc sửa tay không | _(điền)_ |
 
 ## Bảng từ bằng chứng
